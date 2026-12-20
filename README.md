@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg">
-  <img src="assets/bento-light.svg" width="100%" alt="Ayoub Tougani, développeur fullstack. IA et santé réglementée.">
+  <img src="assets/bento-light.svg" width="100%" alt="Ayoub Tougani, développeur. Web, IA, produit.">
 </picture>
 
-**Développeur fullstack à Nancy**, 4 ans et demi cumulés sur du code de production. Deux domaines où je vais plus loin :
+**Développeur.** Je construis des applications web de bout en bout, de l'interface à la base de données, et je m'intéresse de près à l'IA appliquée au développement : agents, LLM, automatisation.
 
-- **IA** : référent IA en entreprise. Deux automatisations recettées : un ticket devient une merge request, et la documentation technique de 4 dépôts se met à jour seule. Un assistant documentaire qui cite ses sources et refuse de répondre hors de son corpus.
-- **Santé réglementée** : une application de suivi patient utilisée chaque jour par des médecins et des prestataires de santé à domicile, sur dispositif médical certifié MDR / ISO 13485. Comptes protégés contre l'usurpation par double authentification.
-- **Fullstack** : React, Next.js, TypeScript, NestJS, Laravel, GraphQL, PostgreSQL. [So Barbers](https://sobarbers.com) : un salon réel prend ses rendez-vous en ligne.
+- **Spécialisation** : la santé connectée et la medtech. Du logiciel pour dispositifs médicaux, avec ce que ça implique de rigueur : MDR, ISO 13485, données de santé.
+- **Projet** : Probenta, un SaaS qui aide les éditeurs de logiciels à signaler leurs failles dans les délais du Cyber Resilience Act.
+- **Stack** : TypeScript, React, Next.js, NestJS, Laravel, GraphQL, PostgreSQL, Docker.
 
 [LinkedIn](https://www.linkedin.com/in/ayoubtougani)
