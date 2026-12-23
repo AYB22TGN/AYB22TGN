@@ -1,4 +1,4 @@
-// Génère assets/bento-dark.svg et assets/bento-light.svg. Modifier un texte ou un chiffre ici, puis : node build.mjs
+// Generates assets/bento-dark.svg and assets/bento-light.svg. Edit a text or a figure here, then: node build.mjs
 import { writeFileSync } from 'node:fs';
 
 const SANS = `-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif`;
@@ -26,9 +26,9 @@ function chips(list, x, y, maxW) {
 const tile = (x, y, w, h, cls, inner) =>
   `<g transform="translate(${x},${y})" class="${cls}"><rect class="tbg" width="${w}" height="${h}" rx="${R}"/>${inner}</g>`;
 
-function deadlines() { // délais de signalement du Cyber Resilience Act
+function deadlines() { // Cyber Resilience Act reporting deadlines
   let o = '<path class="gl" d="M24 140 H258"/>';
-  [[24, '24 h', 'start'], [141, '72 h', 'middle'], [258, '14 j', 'end']].forEach(([x, l, a]) => {
+  [[24, '24 h', 'start'], [141, '72 h', 'middle'], [258, '14 d', 'end']].forEach(([x, l, a]) => {
     o += `<circle class="gd" cx="${x}" cy="140" r="4"/><text class="tiny" x="${x}" y="161" text-anchor="${a}">${l}</text>`;
   });
   return o;
@@ -56,29 +56,29 @@ text{font-family:${SANS};fill:${t.tx}}
   const intro =
     `<g clip-path="url(#c)"><ellipse cx="500" cy="10" rx="300" ry="190" fill="url(#g1)" opacity=".6"/><ellipse cx="120" cy="250" rx="220" ry="110" fill="url(#g2)" opacity=".6"/></g>` +
     `<text class="lab" x="28" y="42">AYOUB TOUGANI</text>` +
-    `<text class="big" x="28" y="110">Développeur.</text>` +
-    `<text class="big" x="28" y="150">Web, IA, produit.</text>` +
-    `<text class="sub" x="28" y="182">Du besoin au logiciel en production</text>`;
+    `<text class="big" x="28" y="110">Developer.</text>` +
+    `<text class="big" x="28" y="150">Web, AI, product.</text>` +
+    `<text class="sub" x="28" y="182">From user needs to production software</text>`;
   const ex =
-    `<text class="lab" x="24" y="42">EN CE MOMENT</text>` +
-    `<text class="h3" x="24" y="80">J'explore les agents IA</text>` +
-    `<text class="h3" x="24" y="102">et l'outillage du dev.</text>` +
-    chips(['Agents IA', 'LLM', 'MCP', 'Claude Code'], 24, 134, 248);
+    `<text class="lab" x="24" y="42">RIGHT NOW</text>` +
+    `<text class="h3" x="24" y="80">Exploring AI agents</text>` +
+    `<text class="h3" x="24" y="102">and developer tooling.</text>` +
+    chips(['AI agents', 'LLM', 'MCP', 'Claude Code'], 24, 134, 248);
   const sa =
-    `<text class="lab" x="24" y="34">SANTÉ CONNECTÉE · MEDTECH</text>` +
-    `<text class="h3" x="24" y="68">Du logiciel pour la santé,</text>` +
-    `<text class="h3" x="24" y="90">là où l'erreur coûte cher.</text>` +
-    chips(['Dispositifs médicaux', 'MDR', 'ISO 13485', 'RGPD'], 24, 112, 238);
+    `<text class="lab" x="24" y="34">DIGITAL HEALTH · MEDTECH</text>` +
+    `<text class="h3" x="24" y="68">Healthcare software,</text>` +
+    `<text class="h3" x="24" y="90">where mistakes are costly.</text>` +
+    chips(['Medical devices', 'MDR', 'ISO 13485', 'GDPR'], 24, 112, 238);
   const pb =
-    `<text class="lab" x="24" y="34">PROBENTA · SAAS CONFORMITÉ</text>` +
-    `<text class="h3" x="24" y="68">Signaler une faille aux</text>` +
-    `<text class="h3" x="24" y="90">autorités dans les délais.</text>` +
-    `<text class="sub" x="24" y="114">Règlement Cyber Resilience Act</text>` + deadlines();
+    `<text class="lab" x="24" y="34">PROBENTA · COMPLIANCE SAAS</text>` +
+    `<text class="h3" x="24" y="68">Reporting vulnerabilities</text>` +
+    `<text class="h3" x="24" y="90">to authorities on time.</text>` +
+    `<text class="sub" x="24" y="114">Cyber Resilience Act</text>` + deadlines();
   const st =
     `<text class="lab" x="24" y="34">STACK</text>` +
     chips(['TypeScript', 'React', 'Next.js', 'NestJS', 'Laravel', 'GraphQL', 'PostgreSQL', 'Docker'], 24, 54, 238);
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 882 402" role="img" aria-labelledby="t"><title id="t">Ayoub Tougani, développeur. Web, IA, produit.</title><style>${css}</style>` +
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 882 402" role="img" aria-labelledby="t"><title id="t">Ayoub Tougani, developer. Web, AI, product.</title><style>${css}</style>` +
     `<defs><clipPath id="c"><rect width="572" height="208" rx="${R}"/></clipPath>` +
     `<radialGradient id="g1"><stop offset="0" stop-color="#3D6BFF" stop-opacity=".9"/><stop offset="1" stop-color="#3D6BFF" stop-opacity="0"/></radialGradient>` +
     `<radialGradient id="g2"><stop offset="0" stop-color="#4FD6C0" stop-opacity=".45"/><stop offset="1" stop-color="#4FD6C0" stop-opacity="0"/></radialGradient></defs>` +
