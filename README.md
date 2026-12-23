@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg">
-  <img src="assets/bento-light.svg" width="100%" alt="Ayoub Tougani, développeur. Web, IA, produit.">
+  <img src="assets/bento-light.svg" width="100%" alt="Ayoub Tougani, developer. Web, AI, product.">
 </picture>
 
-**Développeur.** Je construis des applications web de bout en bout, de l'interface à la base de données, et je m'intéresse de près à l'IA appliquée au développement : agents, LLM, automatisation.
+**Developer.** I build web applications end to end, from the interface to the database, and I have a keen interest in AI applied to software development: agents, LLMs, automation.
 
-- **Spécialisation** : la santé connectée et la medtech. Du logiciel pour dispositifs médicaux, avec ce que ça implique de rigueur : MDR, ISO 13485, données de santé.
-- **Projet** : Probenta, un SaaS qui aide les éditeurs de logiciels à signaler leurs failles dans les délais du Cyber Resilience Act.
-- **Stack** : TypeScript, React, Next.js, NestJS, Laravel, GraphQL, PostgreSQL, Docker.
+- **Focus**: digital health and medtech. Software for medical devices, with the rigour that comes with it: MDR, ISO 13485, health data.
+- **Project**: Probenta, a SaaS that helps software vendors report their vulnerabilities within the Cyber Resilience Act deadlines.
+- **Stack**: TypeScript, React, Next.js, NestJS, Laravel, GraphQL, PostgreSQL, Docker.
 
 [LinkedIn](https://www.linkedin.com/in/ayoubtougani)
