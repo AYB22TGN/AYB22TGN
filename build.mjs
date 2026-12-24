@@ -56,7 +56,7 @@ text{font-family:${SANS};fill:${t.tx}}
   const intro =
     `<g clip-path="url(#c)"><ellipse cx="500" cy="10" rx="300" ry="190" fill="url(#g1)" opacity=".6"/><ellipse cx="120" cy="250" rx="220" ry="110" fill="url(#g2)" opacity=".6"/></g>` +
     `<text class="lab" x="28" y="42">AYOUB TOUGANI</text>` +
-    `<text class="big" x="28" y="110">Developer.</text>` +
+    `<text class="big" x="28" y="110">Software Engineer.</text>` +
     `<text class="big" x="28" y="150">Web, AI, product.</text>` +
     `<text class="sub" x="28" y="182">From user needs to production software</text>`;
   const ex =
@@ -78,7 +78,7 @@ text{font-family:${SANS};fill:${t.tx}}
     `<text class="lab" x="24" y="34">STACK</text>` +
     chips(['TypeScript', 'React', 'Next.js', 'NestJS', 'Laravel', 'GraphQL', 'PostgreSQL', 'Docker'], 24, 54, 238);
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 882 402" role="img" aria-labelledby="t"><title id="t">Ayoub Tougani, developer. Web, AI, product.</title><style>${css}</style>` +
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 882 402" role="img" aria-labelledby="t"><title id="t">Ayoub Tougani, software engineer. Web, AI, product.</title><style>${css}</style>` +
     `<defs><clipPath id="c"><rect width="572" height="208" rx="${R}"/></clipPath>` +
     `<radialGradient id="g1"><stop offset="0" stop-color="#3D6BFF" stop-opacity=".9"/><stop offset="1" stop-color="#3D6BFF" stop-opacity="0"/></radialGradient>` +
     `<radialGradient id="g2"><stop offset="0" stop-color="#4FD6C0" stop-opacity=".45"/><stop offset="1" stop-color="#4FD6C0" stop-opacity="0"/></radialGradient></defs>` +
